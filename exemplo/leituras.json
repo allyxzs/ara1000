@@ -1,0 +1,44 @@
+{
+  "readings": [
+    {
+      "reach": "Upper Verde",
+      "level_m": 2.18,
+      "flow_m3s": 41.5,
+      "turbidity_ntu": 18,
+      "rain_mm": 4.2,
+      "previous_level_m": 2.05
+    },
+    {
+      "reach": "Bridge km 42",
+      "level_m": 4.62,
+      "flow_m3s": 186.0,
+      "turbidity_ntu": 142,
+      "rain_mm": 38.5,
+      "previous_level_m": 4.1
+    },
+    {
+      "reach": "Porto Baixo",
+      "level_m": 3.34,
+      "flow_m3s": 97.2,
+      "turbidity_ntu": 64,
+      "rain_mm": 21.0,
+      "previous_level_m": 3.41
+    },
+    {
+      "reach": "Foz Serena",
+      "level_m": 5.18,
+      "flow_m3s": 240.8,
+      "turbidity_ntu": 210,
+      "rain_mm": 52.3,
+      "previous_level_m": 4.86
+    },
+    {
+      "reach": "Cachoeira Alta",
+      "level_m": 1.42,
+      "flow_m3s": 22.9,
+      "turbidity_ntu": 9,
+      "rain_mm": 1.8,
+      "previous_level_m": 1.4
+    }
+  ]
+}
