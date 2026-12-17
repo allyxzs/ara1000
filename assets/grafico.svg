@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="River levels by reach">
+<rect width="880" height="460" fill="#07141f"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#e8f6ff">ARA 1000 — River level by reach (m)</text>
+<line x1="520.0" y1="70" x2="520.0" y2="410" stroke="#38bdf8" stroke-dasharray="5 5" opacity="0.6"/><text x="490.0" y="432" font-family="monospace" font-size="13" fill="#7dd3fc">attention 3m</text>
+<line x1="613.3" y1="70" x2="613.3" y2="410" stroke="#38bdf8" stroke-dasharray="5 5" opacity="0.6"/><text x="583.3" y="432" font-family="monospace" font-size="13" fill="#7dd3fc">alert 4m</text>
+<line x1="706.7" y1="70" x2="706.7" y2="410" stroke="#38bdf8" stroke-dasharray="5 5" opacity="0.6"/><text x="676.7" y="432" font-family="monospace" font-size="13" fill="#7dd3fc">flood 5m</text>
+<text x="40" y="108" font-family="monospace" font-size="16" fill="#cfe9f7">Foz Serena</text><rect x="240" y="86" width="483.5" height="34" rx="9" fill="#ef4444"/><text x="735.5" y="108" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">5.18 m</text>
+<text x="40" y="172" font-family="monospace" font-size="16" fill="#cfe9f7">Bridge km 42</text><rect x="240" y="150" width="431.2" height="34" rx="9" fill="#fb923c"/><text x="683.2" y="172" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">4.62 m</text>
+<text x="40" y="236" font-family="monospace" font-size="16" fill="#cfe9f7">Porto Baixo</text><rect x="240" y="214" width="311.7" height="34" rx="9" fill="#facc15"/><text x="563.7" y="236" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">3.34 m</text>
+<text x="40" y="300" font-family="monospace" font-size="16" fill="#cfe9f7">Upper Verde</text><rect x="240" y="278" width="203.5" height="34" rx="9" fill="#22c55e"/><text x="455.5" y="300" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">2.18 m</text>
+<text x="40" y="364" font-family="monospace" font-size="16" fill="#cfe9f7">Cachoeira Alta</text><rect x="240" y="342" width="132.5" height="34" rx="9" fill="#22c55e"/><text x="384.5" y="364" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">1.42 m</text>
+</svg>
